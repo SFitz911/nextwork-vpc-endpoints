@@ -1,0 +1,20 @@
+$ PATH=/workspace/nextwork-portfolio/.venv/bin:$PATH TF_PLUGIN_CACHE_DIR=/workspace/nextwork-portfolio/tf-plugin-cache ./local-test.sh
+
+Success! The configuration is valid.
+
+Apply complete! Resources: 17 added, 0 changed, 0 destroyed.
+bucket = "nextwork-vpc-project-579cab60"
+endpoint_id = "vpce-f9e87798bca462a87"
+instance_id = "i-06dde682e647a37ec"
+vpc_id = "vpc-94f3746fcac123d9b"
+PASS: bucket holds the 2 project files (['nextwork-file-1.txt', 'nextwork-file-2.txt'])
+PASS: PutObject from outside the endpoint is denied by the bucket policy (moto enforced it: 403)
+PASS: instance has the S3 instance profile (no static access keys)
+PASS: role policy scoped to this bucket only
+PASS: S3 gateway endpoint in the VPC
+PASS: endpoint attached to the public route table
+PASS: bucket policy denies all access not via the endpoint
+PASS: bucket still holds the 2 project files
+ALL 8 CHECKS PASSED
+
+[exit code 0]
